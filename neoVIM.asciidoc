@@ -1,7 +1,7 @@
 == Non-default configurations and shortcuts
-List of shortcuts related to plugins and custom settings for nvim.
+List of shortcuts related to plugins and custom settings for neoVIm.
 
-Predefinet `<leader>` is kbd:[Space]
+Predefined `<leader>` is `Space`
 
 === File managers 
 
@@ -10,6 +10,6 @@ from editor.
 
 ==== Netrw 
 
-Default exit using the command `:Ex` but shortcuts are `<leader> PV` that allows you exit to `netrw` 
+Default exit using the command `:Ex`, but shortcuts are `<leader> PV` that allows you exit to `netrw` 
 
 
