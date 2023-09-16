@@ -1,15 +1,15 @@
 == Non-default configurations and shortcuts
 List of shortcuts related to plugins and custom settings for nvim.
 
-Predefinet `<leader>` is `Space`
+Predefinet `<leader>` is kbd:[Space]
 
 === File managers 
 
-There two ways to navigate files in nvim. External approach witn `nvim .` and using some plugins
+There are two ways to navigate files in nvim. External approach with `nvim .` and using some plugins
 from editor. 
 
 ==== Netrw 
 
-Default exit using command `:Ex` but shortcuts is `<leader> PV` that allows you exit tp `netrw` 
+Default exit using the command `:Ex` but shortcuts are `<leader> PV` that allows you exit tp `netrw` 
 
 
