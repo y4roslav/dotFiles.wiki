@@ -44,8 +44,15 @@ Predefined `<leader>` is `Space`
 There are two ways to navigate files in nvim. External approach with `nvim .` and using some plugins
 from editor. 
 
-* Default exit using the command `:Ex`, but shortcuts are `<leader> + PV` that allows you exit to `netrw` 
+IMPORTANT: Configuration is using `nvim-tree` plugin instead default `netrw`
+
+* Default exit using the command `:Ex`, but shortcuts are `<leader> + PV` that allows you exit to 
+`netrw` (disabled in favor `neovim-tree`)
 * Second approach is used `telescope` as file manager using `<leader> + fv` shortcut. 
+* `nvim-tree` is used as alternative to `netrw` and can be called using `<leader> + ft`
+
+WARNING: To use `nvim-tree` disabling `netrw` is strongly
+https://github.com/nvim-tree/nvim-tree.lua[recommended] 
 
 ==== Fuzzy Finder
 
