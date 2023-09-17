@@ -1,8 +1,9 @@
-== Systems Requirements 
+= Systems Requirements 
 
-For proper functioning of neoVIM be sure to install all dependencies
+For proper functioning of nvim be sure to install all dependencies
 
-Pynvim implements support for python plugins in neoVIM.
+Pynvim implements support for python plugins in nvim.
+
 .Shell
 [source,bash]
 ----
@@ -10,17 +11,80 @@ Pynvim implements support for python plugins in neoVIM.
 ----
 
 == Non-default configurations and shortcuts
-List of shortcuts related to plugins and custom settings for neoVIM.
+List of shortcuts related to plugins and custom settings for nvim.
 
 Predefined `<leader>` is `Space`
+
+=== General 
+
+|===
+|Shortcut |Purpose
+
+|`<leader>+k`
+|Change to previous buffer
+
+|`<leader>+j`
+|Change to next buffer
+
+|`<leader>+w`
+|Close current buffer aka `:bd`
+
+|`<leader>+tb` 
+| Toggle Tagbar
+
+|`<leader>+rr` 
+| Rust Runnabless 
+
+| `Ctrl+\` 
+| Toggle Terminal 
+|===
 
 === File managers 
 
 There are two ways to navigate files in nvim. External approach with `nvim .` and using some plugins
 from editor. 
 
-==== Netrw 
+* Default exit using the command `:Ex`, but shortcuts are `<leader> + PV` that allows you exit to `netrw` 
+* Second approach is used `telescope` as file manager using `<leader> + fv` shortcut. 
 
-Default exit using the command `:Ex`, but shortcuts are `<leader> PV` that allows you exit to `netrw` 
+==== Fuzzy Finder
 
+|===
+|Shortcut |Purpose
 
+|`<leader>+ff`
+|Find files 
+
+|`<leader>+fg`
+|Live `grep`
+
+|`<leader>+fb`
+|Search across buffers
+
+|`<leader>+fh` 
+|Search across help 
+|===
+
+=== Autocompletion
+
+|===
+|Shortcut |Purpose
+
+|`Ctrl + p` or `Shift + Tab`
+|Select previous item
+
+|`Ctrl + n` or `Tab`
+|Select next item 
+
+|`Ctrl + Shift + f` 
+|Scroll docs -4 
+
+|`Ctrl + f` 
+|Scroll docs 4 
+
+|`Ctrl + Space`
+|Complete 
+
+|`Ctrl + e`
+|Close
+|===
