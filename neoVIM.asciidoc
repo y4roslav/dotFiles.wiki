@@ -1,5 +1,16 @@
+== Systems Requirements 
+
+For proper functioning of neoVIM be sure to install all dependencies
+
+Pynvim implements support for python plugins in neoVIM.
+.Shell
+[source,bash]
+----
+ pip3 install pynvim
+----
+
 == Non-default configurations and shortcuts
-List of shortcuts related to plugins and custom settings for neoVIm.
+List of shortcuts related to plugins and custom settings for neoVIM.
 
 Predefined `<leader>` is `Space`
 
