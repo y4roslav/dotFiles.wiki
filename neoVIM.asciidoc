@@ -95,3 +95,28 @@ https://github.com/nvim-tree/nvim-tree.lua[recommended]
 |`Ctrl + e`
 |Close
 |===
+
+=== Rust Compiler and Debugger
+
+Using https://github.com/simrat39/rust-tools.nvim[`rust-tools`] and 
+https://github.com/mfussenegger/nvim-dap[`nvim-dap`] it have ability to comile and debug code in nvim.
+
+|===
+|Shortcut |Purpose
+
+|`Leader + a` 
+|Toggle execution menu (hover) for `run` or `debug`
+
+|`Leader + e`
+|Toggle code action menu (hover) 
+
+|`Leader + dt` 
+|Add breakpoint for Debugger
+
+|`Leader + do` 
+|Step Over 
+
+|`Leader + dx`
+| Terminate Debugger
+|===
+
