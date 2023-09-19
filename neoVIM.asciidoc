@@ -1,14 +1,13 @@
 = Systems Requirements 
 
-For proper functioning of nvim be sure to install all dependencies
+ After inital version 0.1.0 I switched to LazyVim as base for this 
+configuration.
 
-Pynvim implements support for python plugins in nvim.
+Project page: https://github.com/LazyVim/LazyVim[LazyVim]. 
 
-.Shell
-[source,bash]
-----
- pip3 install pynvim
-----
+Please refer to the https://lazyvim.github.io/installation[documentation] to get started.
+
+NOTE: https://www.lazyvim.org/keymaps[Default Keymaps]
 
 == Non-default configurations and shortcuts
 List of shortcuts related to plugins and custom settings for nvim.
@@ -20,56 +19,20 @@ Predefined `<leader>` is `Space`
 |===
 |Shortcut |Purpose
 
-|`<leader>+k`
+|`Shift+h`
 |Change to previous buffer
 
-|`<leader>+j`
+|`Shift+l`
 |Change to next buffer
 
-|`<leader>+w`
-|Close current buffer aka `:bd`
+|`K` 
+| Rust Hover Runnabless 
 
-|`<leader>+tb` 
-| Toggle Tagbar
+|`S`
+| Search and Jump to precise place
 
-|`<leader>+rr` 
-| Rust Runnabless 
-
-| `Ctrl+\` 
+| `<Leader>+\` 
 | Toggle Terminal 
-|===
-
-=== File managers 
-
-There are two ways to navigate files in nvim. External approach with `nvim .` and using some plugins
-from editor. 
-
-IMPORTANT: Configuration is using `nvim-tree` plugin instead default `netrw`
-
-* Default exit using the command `:Ex`, but shortcuts are `<leader> + PV` that allows you exit to 
-`netrw` (disabled in favor `neovim-tree`)
-* Second approach is used `telescope` as file manager using `<leader> + fv` shortcut. 
-* `nvim-tree` is used as alternative to `netrw` and can be called using `<leader> + ft`
-
-WARNING: To use `nvim-tree` disabling `netrw` is strongly
-https://github.com/nvim-tree/nvim-tree.lua[recommended] 
-
-==== Fuzzy Finder
-
-|===
-|Shortcut |Purpose
-
-|`<leader>+ff`
-|Find files 
-
-|`<leader>+fg`
-|Live `grep`
-
-|`<leader>+fb`
-|Search across buffers
-
-|`<leader>+fh` 
-|Search across help 
 |===
 
 === Autocompletion
@@ -104,19 +67,7 @@ https://github.com/mfussenegger/nvim-dap[`nvim-dap`] it have ability to comile a
 |===
 |Shortcut |Purpose
 
-|`Leader + a` 
-|Toggle execution menu (hover) for `run` or `debug`
-
-|`Leader + e`
-|Toggle code action menu (hover) 
-
-|`Leader + dt` 
-|Add breakpoint for Debugger
-
-|`Leader + do` 
-|Step Over 
-
-|`Leader + dx`
-| Terminate Debugger
+|`K`
+|Toggle execution menu (hover) for `run` or `debug` (doube `K`)
 |===
 
