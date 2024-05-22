@@ -71,3 +71,12 @@ https://github.com/mfussenegger/nvim-dap[`nvim-dap`] it have ability to comile a
 |Toggle execution menu (hover) for `run` or `debug` (doube `K`)
 |===
 
+=== File Manager 
+
+Extra file manager outside Nerd-Tree 
+
+|===
+| Shortcut | Purpose
+| <leader>fv
+| Toggle pop-up file browser in main window
+|===
